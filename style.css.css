@@ -1,0 +1,151 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f5f5;
+    color: #22262b;
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+.wrap {
+    width: 1060px;
+    margin: 0 auto;
+}
+
+header {
+    background: #ffffff;
+    border-bottom: 1px solid #dedee0;
+}
+
+.nav {
+    min-height: 74px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    color: #27292d;
+    font-size: 19px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.brand span {
+    color: #a4a6a9;
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+}
+
+nav a {
+    color: #393d42;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    margin: 32px 0 25px;
+    padding: 32px;
+    background: #ffffff;
+    border: 1px solid #e1e1e3;
+}
+
+.intro {
+    flex: 1;
+}
+
+.label {
+    color: #626973;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+h1 {
+    margin: 8px 0 10px;
+    font-size: 53px;
+    line-height: 1.1;
+    letter-spacing: -2px;
+}
+
+h2 {
+    margin: 8px 0 10px;
+    font-size: 31px;
+    line-height: 1.2;
+}
+
+p {
+    margin: 0 0 15px;
+}
+
+.lead {
+    color: #535861;
+    font-size: 20px;
+    line-height: 1.4;
+}
+
+.hero img {
+    display: block;
+    width: 480px;
+    height: auto;
+    border: 1px solid #dedee0;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 5px;
+    padding: 12px 18px;
+    background: #292d33;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.detail {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    margin: 0 0 25px;
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e1e1e3;
+}
+
+.detail div {
+    flex: 1;
+}
+
+.project {
+    margin: 0 0 30px;
+    padding: 25px 30px;
+    background: #e8e9eb;
+    border: 1px solid #d7d8da;
+}
+
+footer {
+    padding: 18px;
+    background: #292d33;
+    color: #ffffff;
+    font-size: 13px;
+    text-align: center;
+}
